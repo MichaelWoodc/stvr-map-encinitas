@@ -1,0 +1,7 @@
+{
+  "source": "https://coemapservices.encinitasca.gov/hypegis/rest/services/Unsecured/CM_ShortTermRentals/MapServer/0",
+  "request": "https://coemapservices.encinitasca.gov/hypegis/rest/services/Unsecured/CM_ShortTermRentals/MapServer/0/query?where=1%3D1&outFields=%2A&outSR=4326&returnGeometry=true&f=geojson",
+  "retrieved": "2026-12-06",
+  "feature_count": 363,
+  "scope": "City public map service. Verify permit status and expiry fields."
+}
